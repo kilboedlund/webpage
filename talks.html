@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Invited Talks | Karl Kilbo Edlund</title>
+
+    <style>
+        /* --- Reset & basics --- */
+        body {
+            margin: 0;
+            font-family: Helvetica, Arial, sans-serif;
+            background: #FFFFF8;
+            color: #222;
+        }
+
+        a {
+            color: #304C00;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        a:hover {
+            text-decoration: underline;
+        }
+
+        a:focus-visible {
+            outline: 2px solid #304C00;
+            outline-offset: 4px;
+        }
+
+        /* --- Layout container --- */
+        .container {
+            max-width: 860px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* --- Header + navigation --- */
+        header {
+            padding-bottom: 10px;
+            margin-bottom: 20px;
+            border-bottom: 1px solid #ddd;
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px 20px;
+        }
+
+        nav a {
+            font-weight: bold;
+        }
+
+        nav a[aria-current="page"] {
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* --- Talks --- */
+        main {
+            line-height: 1.6;
+        }
+
+        main h2 {
+            line-height: 1.25;
+        }
+
+
+        .talks {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .talks li {
+            margin-bottom: 24px;
+        }
+
+        .talk-title {
+            display: block;
+            font-weight: bold;
+        }
+
+        .talk-details {
+            display: block;
+        }
+
+        .talk-date {
+            display: block;
+            font-size: 0.9rem;
+            color: #666;
+        }
+
+        /* --- Footer --- */
+        footer {
+            text-align: center;
+            font-size: 0.85rem;
+            color: #666;
+            margin-top: 30px;
+            padding-top: 15px;
+            border-top: 1px solid #ddd;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Karl Kilbo Edlund <small>MD PhD</small></h1>
+            <p>
+                Researcher-physician at the
+                <a href="https://www.gu.se">University of Gothenburg&#8599;</a>
+                and
+                <a href="https://www.sahlgrenska.se/">Sahlgrenska University Hospital&#8599;</a>
+            </p>
+
+            <nav aria-label="Main navigation">
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="cv_page.html">CV</a></li>
+                    <li>
+                        <a href="https://scholar.google.com/citations?user=Y_S51dYAAAAJ&amp;hl=en">Publications</a>
+                    </li>
+                    <li><a href="projects_res.html">Research Projects</a></li>
+                    <li><a href="talks.html" aria-current="page">Invited Talks</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <main>
+            <h2>Selection of invited talks</h2>
+            
+            <h3>Environment and health</h3>
+<ul class="talks">
+    <li>
+        <span class="talk-title">
+            Health and economic benefits of air quality
+        </span>
+        <span class="talk-details">
+            Invited presentation · Swedish Public Health Authority
+        </span>
+        <time class="talk-date" datetime="2026-10-08">
+            8 October 2026
+        </time>
+    </li>
+    <li>
+        <span class="talk-title">
+            Air pollution, disease, and environmental justice
+        </span>
+        <span class="talk-details">
+            Invited seminar · Friends of the Earth (Jordens Vänner),
+            Gothenburg chapter
+        </span>
+        <time class="talk-date" datetime="2022-06-12">
+            12 June 2022
+        </time>
+    </li>
+</ul>
+
+<h3>Research policy</h3>
+<ul class="talks">
+    <li>
+        <span class="talk-title">
+            Early-career researchers’ role in shaping open science
+        </span>
+        <span class="talk-details">
+            Invited panel discussion · Open4UA Forum
+        </span>
+        <time class="talk-date" datetime="2026-06-07">
+            7 June 2026
+        </time>
+    </li>
+    <li>
+        <span class="talk-title">
+            Quality in doctoral supervision
+        </span>
+        <span class="talk-details">
+            Invited panel discussion · MSCA Presidency Conference
+        </span>
+        <span class="talk-details">
+            Technical University of Denmark (DTU), Lyngby, Denmark
+        </span>
+        <span class="talk-date">
+            Conference:
+            <time datetime="2025-09-18">18</time>–<time datetime="2025-09-19">19 September 2025</time>
+        </span>
+    </li>
+    <li>
+        <span class="talk-title">
+            Sustainability in doctoral education
+        </span>
+        <span class="talk-details">
+            Invited panel discussion · EUA-CDE thematic workshop
+            on sustainability
+        </span>
+        <span class="talk-details">
+            Representing the European Council of Doctoral Candidates
+            and Junior Researchers (Eurodoc) · Cluj-Napoca, Romania
+        </span>
+        <time class="talk-date" datetime="2024-01-20">
+            20 January 2024
+        </time>
+    </li>
+</ul>
+        </main>
+
+        <footer>
+            &copy; Karl Kilbo Edlund, <span id="year">2026</span>
+        </footer>
+    </div>
+
+    <script>
+        document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>
